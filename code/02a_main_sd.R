@@ -16,7 +16,7 @@
 #   3. Table S4: Item Response Probability Tables
 #      - results/tables/TableS3_LCA_ModelFit_Standard_2013-2024.csv
 #      - results/tables/TableS3_LCA_ModelFit_Standard_2013-2024.html
-#   4. Figures (Deliverable 3):
+#   4. Figure 1:
 #      - results/figures/Figure1_LCA_State_Year_2013_2024.pdf
 # -------------------------------------
 
