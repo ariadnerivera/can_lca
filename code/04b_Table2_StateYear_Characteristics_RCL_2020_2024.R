@@ -334,7 +334,6 @@ gtsave(
   data = table1_gt,
   filename = file.path(
     dir_output,
-    ,
     "Table2_StateYear_Characteristics_RCL_2020_2024.html"
   )
 )
@@ -343,7 +342,6 @@ gtsave(
   data = table1_gt,
   filename = file.path(
     dir_output,
-    ,
     "Table2_StateYear_Characteristics_RCL_2020_2024.docx"
   )
 )
