@@ -101,21 +101,6 @@ Detailed definitions and coding rules are provided in:
 - `data/3_analytic/lca_provisions_category_labels.csv`
 - Appendix Table S1
 
-### Data sources
-
-1. Substance Abuse and Mental Health Services Administration (SAMHSA). National Survey on Drug Use and Health (NSDUH).
-2. 
-3. 
-4. Martins et al. 
-5. Alcohol Policy Information System (APIS).
-6. 
-7. MIT Election Data and Science Lab.
-8. National Association of State Budget Officers (NASBO).
-9. U.S. Census Bureau, American Community Survey 5-Year Estimates.
-10. U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics.
-11. U.S. Census Bureau, 2020 Census Urban and Rural Classification.
-12. U.S. Census Bureau, Economic Census.
-
 
 ## Computational requirements
 
