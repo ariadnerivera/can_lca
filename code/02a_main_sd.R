@@ -235,7 +235,9 @@ itemprobability_named <- lca_main_standard$c4_lca_main_sd.out$parameters$probabi
     values_from = est,
     names_prefix = "Class"
   ) %>% 
-  left_join(labels_df, by = c("param" = "var", "match_level" = "level")) %>% 
+  left_join(labels_df, by = c("param" = "var", "match_level" = "level")) %>%
+  mutate(provision = factor(provision, levels = unique(labels_df$provision))) %>%
+  arrange(provision, match_level) %>%
   select(
     `Policy provision - category` = short_label,       
     Description = full_label,        
@@ -282,9 +284,9 @@ lca4_sd <- state_info %>%
   mutate(
     lawtype_sd = case_when(
       C == 4 ~ 0, # States without RML
-      C == 3 ~ 1, # Early legalization
-      C == 2 ~ 2, # More regulated than 1
-      C == 1 ~ 3  # More regulated than 2
+      C == 3 ~ 1, # Pre-commercial
+      C == 2 ~ 2, # Full Access
+      C == 1 ~ 3  # Dispensary Access
     )
   )
 
@@ -382,7 +384,7 @@ lca4_sd_gp <- ggplot(lca4_sd, aes(x = as.factor(year), y = stabbr, fill = as.fac
     x = "Year", 
     y = "State",
     title = "Figure 1: Results of the 4 latent class solution by state and year from 2013 to 2024",
-    caption = "Note. Each tile shows a state’s most likely latent class in a given year. changes across years within a state are descriptive and were not modeled as transitions."
+    caption = "Note. Each tile shows a state’s most likely latent class in a given year, changes across years within a state are descriptive and were not modeled as transitions."
   )
 
 # Print Plot
