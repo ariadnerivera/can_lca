@@ -1,0 +1,63 @@
+# Install packages if you haven't already
+# install.packages(c("corrplot", "car"))
+
+library(corrplot)
+library(car)
+
+# 1. Define your exact list of covariates
+covariate_names <- c("mrjprev", "cansls", "neighrml", "yrsmml", "beertax",
+                     "cigtax", "pctrep", "socorg", "pcturban", "medage", 
+                     "pctwhite", "income", "unemp")
+
+# 2. Isolate these columns from your dataset
+# (Replace 'my_data' with the actual name of your dataset in R)
+
+my_data <- read.csv(here("data", "3_analytic", "analytic_allvars_2020_2024.csv"))
+
+covars <- my_data |>
+  transmute(
+    stfips, year,
+    mrjprev  = MRJMON_12_plus_prev,
+    cansls   = cansls_pc ,
+    neighrml = pct_neighbors_with_rml,    # CHECK coding: 0-1 vs 0-100 vs binary
+    yrsmml   = years_since_mml,
+    beertax  = beertaxp100,               # cents per gallon
+    cigtax = tax_cents, #did not include because it is highly colinear with pctrep
+    pctrep   = pct_republican,
+    socorg   = socialorg_pc,
+    pcturban = pct_urbanpop_2010,
+    medage,
+    pctwhite = pct_NH_white,
+    income   = medhhincp1K,
+    unemp    = unemprate
+  )
+
+covariates_data <- covars[, covariate_names]
+
+
+
+# 3. Calculate and print the correlation matrix
+cor_matrix <- cor(covariates_data, use = "complete.obs")
+print("--- Correlation Matrix ---")
+print(round(cor_matrix, 2))
+
+# 4. Visualize the matrix (makes high correlations jump out visually)
+# Prints a clean grid; dark red/blue indicates high correlation
+corrplot(cor_matrix, method = "color", type = "upper", 
+         tl.col = "black", addCoef.col = "black", 
+         number.cex = 0.7, diag = FALSE, tl.cex = 0.8)
+
+# 5. Variance Inflation Factor (VIF) Test
+# We create a random dummy outcome variable just to build the regression structure.
+# This allows us to test the multicollinearity of all 13 predictors together.
+set.seed(123)
+covariates_data$dummy_y <- rnorm(nrow(covariates_data))
+
+# Dynamically build the regression formula: dummy_y ~ mrjprev + cansls + ...
+fmla <- as.formula(paste("dummy_y ~", paste(covariate_names, collapse = " + ")))
+
+# Run the model and print the VIF scores
+dummy_model <- lm(fmla, data = covariates_data)
+print("--- Variance Inflation Factor (VIF) Scores ---")
+print(vif(dummy_model))
+
