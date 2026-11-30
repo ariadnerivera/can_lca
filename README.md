@@ -218,8 +218,6 @@ Primary analytic datasets:
 |---|---|
 | [`02a_main_sd.R`](code/02a_main_sd.R) | Runs the primary pooled standard LCA for 2013–2024. Fits 1- through 5-class models, produces model-fit statistics, creates item-response probability tables, and generates the main state-year LCA figure. |
 | [`02abis_main_sd_Figure2.R`](code/02abis_main_sd_Figure2.R) | Creates Figure 2 from the selected primary standard-LCA solution. |
-| [`02abis_models_lca_2013_2024.qmd`](code/02abis_models_lca_2013_2024.qmd) | Quarto document used to summarize and present LCA model results for 2013–2024. |
-| [`02abis_models_lca_2013_2024.html`](code/02abis_models_lca_2013_2024.html) | Rendered HTML version of the LCA model-results document. |
 | [`02b_main_ml.R`](code/02b_main_ml.R) | Runs the multilevel LCA sensitivity analysis, accounting for clustering of state-years within states. |
 
 #### Sensitivity analyses
