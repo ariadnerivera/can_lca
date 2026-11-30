@@ -1,0 +1,54 @@
+domain,provision,var,level,lca,full_label,short_label
+Governance,Regulatory agency composition,regag,0,FALSE,Does not apply,Agency - N/A
+Governance,Regulatory agency composition,regag,1,FALSE,Regulatory agencies did not include a public health or consumer protection agency,Agency - No PH
+Governance,Regulatory agency composition,regag,2,FALSE,Regulatory agencies included a public health or consumer protection agency,Agency - PH
+Governance,Role of local authority,lcauth,0,TRUE,Does not apply or no local authority provision,Local - None
+Governance,Role of local authority,lcauth,1,TRUE,Localities authorized to regulate recreational cannabis within their borders,Local - Regulate
+Governance,Role of local authority,lcauth,2,TRUE,Localities authorized to opt out of the statewide system or to regulate within their borders,Local - Opt-out + regulate
+Products permitted,THC potency limits,thclim,0,TRUE,Does not apply or no potency limit specified for retail products,THC limit - None
+Products permitted,THC potency limits,thclim,1,TRUE,Potency limit specified for one or more product types,THC limit - Yes
+Access and retail controls,Home cultivation,rmlhc,0,FALSE,Does not apply or home cultivation not permitted,Cultivation - No
+Access and retail controls,Home cultivation,rmlhc,1,FALSE,Home cultivation permitted,Cultivation - Yes
+Access and retail controls,Home delivery,hmdl,0,TRUE,Does not apply or no home delivery provision,Delivery - None
+Access and retail controls,Home delivery,hmdl,1,TRUE,"Home delivery allowed, with or without restrictions",Delivery - Allowed
+Access and retail controls,Home delivery,hmdl,2,TRUE,Home delivery prohibited,Delivery - Prohibited
+Access and retail controls,Statewide retail outlet limits,estlm,0,FALSE,Does not apply or no limit on number of retail licenses specified,Outlet cap - No
+Access and retail controls,Statewide retail outlet limits,estlm,1,FALSE,Limit on number of retail licenses,Outlet cap - Yes
+Consumption restrictions,Public use restrictions,pblus,0,TRUE,Does not apply or no public use provision,Public use - None
+Consumption restrictions,Public use restrictions,pblus,1,TRUE,Public use restricted but not prohibited,Public use - Restricted
+Consumption restrictions,Public use restrictions,pblus,2,TRUE,Public use prohibited,Public use - Prohibited
+Consumption restrictions,Permitted consumption setting for retail cannabis,rtl,0,TRUE,Does not apply or no retail sales permitted (neither on- nor off-premises),Retail - None
+Consumption restrictions,Permitted consumption setting for retail cannabis,rtl,1,TRUE,Retail sales for off-premises consumption only,Retail - Off-premises only
+Consumption restrictions,Permitted consumption setting for retail cannabis,rtl,2,TRUE,Retail sales for both on- and off-premises consumption,Retail - On + off
+Pricing and taxation,Pricing controls,prcng,0,TRUE,Does not apply or no pricing controls in place,Pricing - None
+Pricing and taxation,Pricing controls,prcng,1,TRUE,One or more pricing controls in place,Pricing - Yes
+Pricing and taxation,Taxation regime,tax2,0,FALSE,Does not apply or no taxation provision,Tax - None
+Pricing and taxation,Taxation regime,tax2,1,FALSE,Sales-based tax only,Tax - Sales
+Pricing and taxation,Taxation regime,tax2,2,FALSE,Weight-based tax only,Tax - Weight
+Pricing and taxation,Taxation regime,tax2,3,FALSE,Combined sales- and weight-based tax,Tax - Sales + weight
+Pricing and taxation,Taxation regime,tax2,4,FALSE,Potency-based (THC) tax,Tax - Potency
+Pricing and taxation,Taxation regime,tax3,0,TRUE,Does not apply or no taxation provision,Tax - None
+Pricing and taxation,Taxation regime,tax3,1,TRUE,Sales-based tax only,Tax - Sales
+Pricing and taxation,Taxation regime,tax3,2,TRUE,"Weight-based tax, with or without an accompanying sales-based tax",Tax - Weight (±sales)
+Pricing and taxation,Taxation regime,tax3,3,TRUE,Potency-based (THC) tax,Tax - Potency
+Marketing,Packaging requirements,pkr,0,FALSE,Does not apply or no packaging requirements,Packaging - None
+Marketing,Packaging requirements,pkr,1,FALSE,"Packaging requirements in place (e.g., child-resistant, tamper-resistant); serving size not required",Packaging - No serving size
+Marketing,Packaging requirements,pkr,2,FALSE,Packaging required to state serving size,Packaging - Serving size
+Marketing,Warning labeling requirements,warnr,0,FALSE,Does not apply or no warning labeling requirements,Warning - None
+Marketing,Warning labeling requirements,warnr,1,FALSE,"Warning label required to state THC content or serving size, but not both",Warning - THC or serving size
+Marketing,Warning labeling requirements,warnr,2,FALSE,Warning label required to state both THC content and serving size,Warning - THC + serving size
+Marketing,Packaging or warning labeling (combined indicator),pkwrn,0,TRUE,"Neither serving size on packaging nor both THC content and serving size on warning label required, or does not apply",Label - None
+Marketing,Packaging or warning labeling (combined indicator),pkwrn,1,TRUE,"Serving size required on packaging, or both THC content and serving size required on warning label",Label - Serving size/THC
+Marketing,Advertising restrictions,adgn,0,TRUE,Does not apply or no advertising restrictions,Advertising - None
+Marketing,Advertising restrictions,adgn,1,TRUE,"Advertising content or placement restricted, not both",Advertising - Content or placement
+Marketing,Advertising restrictions,adgn,2,TRUE,Advertising content and placement both restricted,Advertising - Content + placement
+Underage restrictions,Underage prohibitions,undrg2,0,FALSE,Does not apply,Underage - N/A
+Underage restrictions,Underage prohibitions,undrg2,1,FALSE,"Furnishing, possession and/or purchase prohibited; consumption not explicitly prohibited",Underage - No consumption ban
+Underage restrictions,Underage prohibitions,undrg2,2,FALSE,Consumption explicitly prohibited,Underage - Consumption banned
+Driving restrictions,Adult impaired driving,drvpr2,0,TRUE,Does not apply,Driving - N/A
+Driving restrictions,Adult impaired driving,drvpr2,1,TRUE,No cannabis-specific prohibition; general impaired-driving laws apply,Driving - General
+Driving restrictions,Adult impaired driving,drvpr2,2,TRUE,Driving prohibited; no THC limit or evidentiary standard specified,Driving - No THC limit
+Driving restrictions,Adult impaired driving,drvpr2,3,TRUE,Driving prohibited; THC limit specified,Driving - THC limit
+Driving restrictions,Open container in the passenger compartment,opncn,0,TRUE,Does not apply,Open container - N/A
+Driving restrictions,Open container in the passenger compartment,opncn,1,TRUE,No open container law,Open container - No law
+Driving restrictions,Open container in the passenger compartment,opncn,2,TRUE,Open containers prohibited in passenger compartments,Open container - Prohibited
